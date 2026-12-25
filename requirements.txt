@@ -1,0 +1,8 @@
+# MotionWatch AI - Python Dependencies
+# Verified on Python 3.11.9
+opencv-python>=5.1.0
+numpy>=2.4.0
+Pillow>=13.0.0
+
+# Automated Testing (Phase 5)
+pytest>=8.0.0
